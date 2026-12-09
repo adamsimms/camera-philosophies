@@ -1,6 +1,6 @@
 # Shared Dependabot policy
 #
-# Applied by adamsimms/dependabot-policy sync, or copied from adamsimms/repo-template.
+# Applied by adamsimms/dependabot-policy sync, or copied from the project-repo template in adamsimms/studio.
 # Security updates are enabled at the repo level (separate from version updates).
 # This template repo has no package.json, so it only watches GitHub Actions.
 # Repos created from it get the npm block from the dependabot-policy sync.
